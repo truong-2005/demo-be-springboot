@@ -1,0 +1,87 @@
+{"properties": [
+  {
+    "name": "jwt.secret",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.secret'"
+  },
+  {
+    "name": "jwt.expiration",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.expiration'"
+  },
+  {
+    "name": "app.jwt.secret",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.secret'"
+  },
+  {
+    "name": "app.jwt.expiration-ms",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.expiration-ms'"
+  },
+  {
+    "name": "app.jwt.expiration-ms",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.expiration-ms'"
+  },
+  {
+    "name": "app.jwt.expiration-ms",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.expiration-ms'"
+  },
+  {
+    "name": "app.mail.from",
+    "type": "java.lang.String",
+    "description": "A description for 'app.mail.from'"
+  },
+  {
+    "name": "app.base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'app.base-url'"
+  },
+  {
+    "name": "app.email.verification-expire-hours",
+    "type": "java.lang.String",
+    "description": "A description for 'app.email.verification-expire-hours'"
+  },
+  {
+    "name": "app.admin.email",
+    "type": "java.lang.String",
+    "description": "A description for 'app.admin.email'"
+  },
+  {
+    "name": "app.admin.password",
+    "type": "java.lang.String",
+    "description": "A description for 'app.admin.password'"
+  },
+  {
+    "name": "app.admin.full-name",
+    "type": "java.lang.String",
+    "description": "A description for 'app.admin.full-name'"
+  },
+  {
+    "name": "app.upload.dir",
+    "type": "java.lang.String",
+    "description": "A description for 'app.upload.dir'"
+  },
+  {
+    "name": "app.images.path",
+    "type": "java.lang.String",
+    "description": "A description for 'app.images.path'"
+  },
+  {
+    "name": "app.jwt.issuer",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.issuer'"
+  },
+  {
+    "name": "app.jwt.audience",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.audience'"
+  },
+  {
+    "name": "app.jwt.expiry-minutes",
+    "type": "java.lang.String",
+    "description": "A description for 'app.jwt.expiry-minutes'"
+  }
+]}
